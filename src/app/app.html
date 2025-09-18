@@ -1,0 +1,23 @@
+<div style="max-width:800px;margin:24px auto;font-family:Arial,Helvetica,sans-serif">
+  <h1>Angular Counter — Local vs Shared State</h1>
+
+  <!-- Local state demo -->
+  <section style="border:1px solid #ddd;padding:12px;border-radius:6px;margin-bottom:20px">
+    <h2>1) Local Counter (component-only state)</h2>
+    <app-counter-local></app-counter-local>
+  </section>
+
+  <!-- Shared state demo -->
+  <section style="border:1px solid #ddd;padding:12px;border-radius:6px">
+    <h2>2) Shared Counter (service + RxJS)</h2>
+    <p>Two displays below show the same shared value:</p>
+
+    <app-counter-display></app-counter-display>
+    <app-counter-controls></app-counter-controls>
+
+    <hr style="margin:12px 0"/>
+
+    <p><strong>Another place showing the same shared counter:</strong></p>
+    <app-counter-display></app-counter-display>
+  </section>
+</div>
